@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo-App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Todo-App</h1>
+
+    
+    <form onsubmit="Check_todo(event)">
+        <fieldset>
+            <legend>Todo-App</legend>
+            <label for="todo">Enter what you want Todo:</label>
+            <br>
+            <input type="text" placeholder="e.g buy something sell something etc" 
+            class="todo-input" id="todo" name="todo" required>
+            <button type="submit">Add Todo</button>
+        </fieldset>
+    </form>
+
+<div class="result">
+</div>
+
+
+    <script src="app.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 30%, #764ba2 100%);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #fff;
+    text-shadow: 12px 12px 12px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+form
+ {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 12px 8px 32px rgba(0,0,0,0.8);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+fieldset {
+    border: none;
+    margin: 0;
+    padding: 0;
+
+}
+
+legend {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #1432b9;
+    text-align: center;
+    text-decoration: underline;
+
+
+}
+
+label {
+    display: block;
+    margin-bottom: -12px;
+    font-size: 1rem;
+    font-weight: 800;
+    color: #555;
+    text-align: center;
+
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+button[type="submit"] {
+    background: linear-gradient(135deg, #667eea 30%, #764ba2 100%);
+    color: white;
+    width: 50%;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    margin-left: 25%;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+button[type="submit"]:active {
+    transform: translateY(0);
+}
+
+.result {
+    background: transparent;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    max-width: 500px;
+}
+
+.result h2 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    padding: 10px;
+
+    background: #f7f7f7;
+    border-left: 12px solid #2949da;
+    border-radius: 5px;
+    color: #333;
+
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+
+    height: auto;
+    line-height: 1.4;
+}
+
+.result h2:last-child {
+    margin-bottom: 0;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    form, .result {
+        padding: 20px;
+    }
+
+    legend {
+        font-size: 1.2rem;
+    }
+}
